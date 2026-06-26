@@ -3,14 +3,14 @@
 </h1>
 </em>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=29&duration=2500&pause=500&width=550&lines=Student+by+Day;Competitive+Programmer+by+Night+;Passionate+learner+Always)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=29&duration=2500&pause=500&width=550&lines=Turning+coffee+into+code;Working+due+to+Inertia;Let's+talk+more+commits;Passionate+learner+Always)](https://git.io/typing-svg)
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
  
 </p>
 <em>
 <p align='center'>
-  Passionate about programming and design</b> 
+  Passionate about Data and designs, are you too? </b> 
 </p>
 </em>
 
